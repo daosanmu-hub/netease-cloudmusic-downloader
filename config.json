@@ -1,0 +1,9 @@
+{
+  "cookies_file": "cookies.txt",
+  "output_dir": "E:\\网易云音乐下载器\\网易云音乐下载",
+  "quality": "exhigh",
+  "max_count": 1,
+  "mode": "liked",
+  "song_ids": [],
+  "album_id": 0
+}
